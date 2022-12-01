@@ -63,7 +63,7 @@ Make a class using type ICommand, put it into the Commands folder. Here is an ex
 
 After implementing the new Class, we can actually implement it into the program by doing the following steps within `CommandHandler.cs`
 
-1.
+1. Implement the newly created class as an object within the Commands class inside CommandHandler.cs
 ```csharp
    public static class Commands
         {
